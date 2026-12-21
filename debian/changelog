@@ -4,6 +4,10 @@ debianutils (5.25) UNRELEASED; urgency=medium
   * savelog: Fix gzip error message for "savelog -C -d" (Closes: #1104482).
   * d/copyright: Remove old FSF addresses from copyright.
 
+  [ wangzhaohui ]
+  * ischroot.c: ischroot returns 0 in unshare mode. Return a non-zero value
+    unless the process is actually inside a chroot (Closes: #1100744).
+
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Sat, 19 Dec 2026 17:25:13 +0200
 
 debianutils (5.24) unstable; urgency=medium
