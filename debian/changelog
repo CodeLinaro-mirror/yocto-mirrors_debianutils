@@ -8,6 +8,10 @@ debianutils (5.25) UNRELEASED; urgency=medium
   * ischroot.c: ischroot returns 0 in unshare mode. Return a non-zero value
     unless the process is actually inside a chroot (Closes: #1100744).
 
+  [ Bjarni Ingi Gislason ]
+  * which.debianutils.1: Editorial changes for this man page
+    (Closes: #1094204).
+
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Sat, 19 Dec 2026 17:25:13 +0200
 
 debianutils (5.24) unstable; urgency=medium
